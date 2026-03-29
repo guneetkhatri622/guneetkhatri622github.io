@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>index.html
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Marketer Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0f172a;
+  color: white;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: rgba(0,0,0,0.5);
+  position: sticky;
+  top: 0;
+}
+
+nav h2 {
+  color: #38bdf8;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+}
+
+.hero h1 {
+  font-size: 45px;
+}
+
+.hero span {
+  color: #38bdf8;
+}
+
+.hero p {
+  margin: 15px 0;
+  color: #94a3b8;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #38bdf8;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: white;
+}
+
+/* SECTION */
+section {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+/* SERVICES */
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card h3 {
+  color: #38bdf8;
+}
+
+/* PROJECTS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.project {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+/* CONTACT */
+.contact a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  background: black;
+  text-align: center;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  nav {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>Your Name</h2>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <h1>Hi, I'm <span>GUNEET KHATRI</span></h1>
+  <p>Digital Marketer | SEO Expert | Lead Generator</p>
+  <a href="https://wa.me/91XXXXXXXXXX">
+    <button class="btn">Hire Me</button>
+  </a>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>My Services</h2>
+  <div class="services">
+
+    <div class="card">
+      <h3>SEO Optimization</h3>
+      <p>Rank your website on Google</p>
+    </div>
+
+    <div class="card">
+      <h3>Social Media Marketing</h3>
+      <p>Grow your Instagram & brand</p>
+    </div>
+
+    <div class="card">
+      <h3>Paid Ads</h3>
+      <p>Generate leads using ads</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>My Projects</h2>
+
+  <div class="projects">
+
+    <div class="project">
+      <h3>SEO Project</h3>
+      <p>Increased traffic by 200%</p>
+    </div>
+
+    <div class="project">
+      <h3>Instagram Growth</h3>
+      <p>10K followers in 30 days</p>
+    </div>
+
+    <div class="project">
+      <h3>Lead Generation</h3>
+      <p>Generated 100+ leads/month</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section>
+  <h2>About Me</h2>
+  <p>I help businesses grow online using SEO, Social Media & Ads strategies.</p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Contact Me</h2>
+  <p>Email: khatriguneet622@email.com</p>
+  <p>Instagram: @Guneet.estheticss_</p>
+  <a href="https://wa.me/918058930127">Chat on WhatsApp</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Your Name | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
